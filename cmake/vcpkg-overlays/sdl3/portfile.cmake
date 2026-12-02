@@ -44,8 +44,8 @@ endif()
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO libsdl-org/SDL
-    REF "release-${VERSION}"
-    SHA512 91d24360f561e18ad194620300a32cf741ce026a34849cbd284b4e23cfa72ea50ed7a3fcc783e190751a16897623ae75bd52f492fcffc4865cf1c323a40432b5
+    REF d59ff4ae8650ab6fddf4cf1424b1240691ead5d6
+    SHA512 af1233faa18e0d33a02f3d2f5fbfdba7afa14cf503f18d38db759a5aed43d2ec53dc99be69905a433caa79d82fa793696d22e3d9073b49a3daffa9fa58a7636d
     HEAD_REF main
     PATCHES
         fix-freebsd.patch
